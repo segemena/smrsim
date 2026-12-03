@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+.venv/
+.review-venv/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+build/
+dist/
+
+# NRC FSAR chapter PDFs: public record, re-fetchable by ADAMS accession number
+# (see reference/nuscale_design_data/DESIGN_DATA_SURVEY_2026-08-27.md for the index)
+reference/nuscale_design_data/*.pdf
+# figure renders of the FSAR pages used by the study notes (re-derivable with pdftoppm)
+reference/nuscale_design_data/renders/
+# the same for the reference papers' figure pages (study notes, 2026-09-04 on)
+reference/papers/renders/
+
+# reference papers: the private repo keeps them ON DISK for working use, but no PDF is
+# tracked from 2026-09-03 on (audit R1; release policy 2026-09-03: links only, README is
+# the pointer). Earlier tracked PDFs remain private; clean export excludes them without a history purge.
+reference/papers/*.pdf
+
+# paper 1 manuscript: LaTeX build artefacts (paper1/main.pdf itself is tracked)
+paper1/build/
+
+# Review working renders and plotted arrays are bundled in the evidence ZIP.
+output/review/evidence/*_pages/
+output/review/evidence/original_figure_renders/
+output/review/evidence/*_contact_*.png
+output/review/evidence/manuscript_text.*
+output/review/evidence/regenerated_figures/*.png
+output/review/evidence/regenerated_figures/*.json.gz
+
+# Step-5h local verification logs, temporary test trees, renderer and downloaded TeX tool.
+output/step5h_*

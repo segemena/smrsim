@@ -1,0 +1,17 @@
+# Line endings: LF in the repository and in every working copy, on every platform
+# (review 2026-08-25, R9c: CRLF churn was hiding real edits).
+* text=auto eol=lf
+*.png binary
+
+# Manuscript PDFs can begin with long text headers; never treat their streams as text.
+paper1/main.pdf binary
+paper1/supplementary.pdf binary
+
+# The original Simulink models and stored runs of the 2016 study: byte for byte, their
+# checksums are held by a test (reference/simulink/SHA256SUMS).
+reference/simulink/*.slx binary
+reference/simulink/*.mat binary
+
+# Preserve review artifacts without line-ending conversion or text diffs.
+output/review/*.pdf binary
+output/review/*.zip binary

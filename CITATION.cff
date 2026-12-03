@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use smrsim, please cite the software record below and the 2016 paper that the model lineage descends from."
+type: software
+title: "smrsim: a nonlinear dynamic model of a natural-circulation integral pressurized water reactor"
+abstract: >-
+  Python port and re-baselining of the Arda & Holbert (2016) nonlinear dynamic model of a
+  natural-circulation integral pressurized water reactor: point-kinetics core with one fuel
+  and two coolant lumps and a natural-circulation flow law, a three-region moving-boundary
+  helical-coil steam generator, a two-region pressurizer, the riser/downcomer lags and the
+  steam valve and turbine; three parameter variants (the 2016 model,
+  the NuScale DCA-2020 and US460 design points) with the validation scripts of the benchmark.
+authors:
+  - family-names: Arda
+    given-names: Samet E.
+    orcid: "https://orcid.org/0000-0003-3269-7095"
+version: 1.0.0
+date-released: "2026-11-23"
+license: MIT
+repository-code: "https://github.com/segemena/smrsim"
+doi: 10.5281/zenodo.24489292
+keywords:
+  - small modular reactor
+  - integral PWR
+  - natural circulation
+  - nonlinear dynamic model
+  - helical-coil steam generator
+  - pressurizer
+  - process control
+  - benchmark
+preferred-citation:
+  type: article
+  title: "Nonlinear dynamic modeling and simulation of a passively cooled small modular reactor"
+  authors:
+    - family-names: Arda
+      given-names: Samet E.
+    - family-names: Holbert
+      given-names: Keith E.
+  journal: "Progress in Nuclear Energy"
+  volume: 91
+  start: 116
+  end: 131
+  year: 2016
+  doi: 10.1016/j.pnucene.2016.03.033

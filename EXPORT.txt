@@ -1,0 +1,7 @@
+smrsim public export of smr commit ecf908c267023fe909ddac80d48dc97aae129b9d (v1.0.0)
+export-format: smrsim-export-v1
+173 files selected
+manifest-sha256: 1ea205e6a4092cbfa3f1fa526efffee6329b305c72d98c5f0049d45c5fa02dbc
+exporter-sha256: 31fcee440b4de3846f201226af18449d3859ab8eaf8415693f3a20c740df2576
+content-sha256: 561d9f6f3f69b0a5725acddf4df05a829d8df839fdde66b8ba31f76a16b133db
+repository-url: https://github.com/segemena/smrsim
